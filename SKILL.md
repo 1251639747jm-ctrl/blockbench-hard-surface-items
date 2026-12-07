@@ -1,9 +1,10 @@
 ---
-name: blockbench-cube-colorwork
-description: 根据参考图在 Blockbench 中用可编辑的 Cube 勾勒外形和内部色界、填色与保形减块。适用于先做轮廓再填内部、用几何表现花纹、检查共边，或在统一像素密度下按材质烘焙有限色阶的任务。
+name: blockbench-hard-surface-items
+description: 根据参考图在 Blockbench 中用可编辑 Cube 制作或精修硬表面物品，包括道具、载具和机械外壳。沿轮廓与色界构形、检查共边、保形减块并按材质限色烘焙。仅用于硬表面物品，不适用于人物、动物或其他生物建模。
+license: All Rights Reserved. See LICENSE.
 ---
 
-# 纯 Cube 雕色与限色烘焙
+# Blockbench 硬表面物品建模
 
 由 Codex 调用同目录下的 `scripts/colorwork.py`。命令、输入规格、依赖、支持的工程和失败恢复见 [工具接口](references/tools.md)。先根据当前需求选阶段，沿用用户已认可的基线、色块、预算和相机。仅处理工具或技能时，测试用独立副本。
 

@@ -1,4 +1,4 @@
 interface:
-  display_name: "纯 Cube 雕色与限色烘焙"
-  short_description: "沿色界共边勾形、填实与减块，统一纹素并按材质限色烘焙。"
-  default_prompt: "用 $blockbench-cube-colorwork 按参考先做纯色几何，再检查接面、统一纹素并烘焙光影。"
+  display_name: "Blockbench 硬表面物品建模"
+  short_description: "用可编辑 Cube 勾勒道具与载具的硬表面轮廓，检查共边并按材质限色烘焙。"
+  default_prompt: "用 $blockbench-hard-surface-items 按物品参考图制作可编辑的硬表面模型，核对轮廓、镂空和接缝，再按材质烘焙光影。"
